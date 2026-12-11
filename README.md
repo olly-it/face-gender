@@ -15,6 +15,13 @@ Poi segui questi passi:
    * foto da dataset pubblici (es. immagini di volti da open datasets),  
    Es. dataset: https://www.kaggle.com/datasets?search=gender+age+faces
    * oppure farti foto da webcam (funziona anche così per un test rapido).
+
+   Le immagini usate per il training vanno messe in locale in `datasets/` (non committata, è nel `.gitignore`), una sottocartella per classe, ad es.:
+   ```
+   datasets/Male and Female face dataset/Male Faces/*.jpg
+   datasets/Male and Female face dataset/Female Faces/*.jpg
+   ```
+   Il codice non legge questa cartella: serve solo per caricare le foto su Teachable Machine. Per far girare le app bastano i modelli già esportati (`tm-my-image-model/`).
    
 
 
